@@ -1,8 +1,25 @@
-# React + Vite
+# Refokus Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end clone of the Refokus agency website, built to practise scroll animations and layout with React.
 
-Currently, two official plugins are available:
+**Live demo:** https://aarpit688.github.io/Refokus_Clone/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
+
+- Responsive navbar, work showcase, product sections and footer
+- Scrolling marquees and smooth scrolling with Locomotive Scroll
+- Hover and entrance animations with Framer Motion
+- Styled with Tailwind CSS and the Satoshi font
+
+## Tech stack
+
+React, Vite, Tailwind CSS, Framer Motion, Locomotive Scroll, React Icons. Deployed with GitHub Pages.
+
+## Running it locally
+
+```bash
+npm install
+npm run dev
+```
+
+Run `npm run deploy` to publish to GitHub Pages.
